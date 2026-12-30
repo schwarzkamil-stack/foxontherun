@@ -107,7 +107,8 @@ document.addEventListener('DOMContentLoaded', () => {
       
       // Allow default smooth hash scrolling (progressive enhancement)
       const targetId = link.getAttribute('href');
-      const targetElement = document.querySelector(targetId);
+      // Links to another page (e.g. "/#about") are left to the browser
+      const targetElement = targetId.startsWith('#') ? document.querySelector(targetId) : null;
       
       if (targetElement) {
         e.preventDefault();

@@ -1,3 +1,10 @@
 {
-  "name": "foxontherun"
+  "name": "foxontherun",
+  "redirects": [
+    {
+      "source": "/kariera",
+      "destination": "/kariera/ux-cx-analytik",
+      "statusCode": 302
+    }
+  ]
 }

@@ -663,6 +663,10 @@ p {
   align-items: center;
 }
 
+.footer-link:hover {
+  color: var(--accent-color);
+}
+
 .footer-separator {
   margin: 0 4px;
   color: var(--border-color);
@@ -789,5 +793,166 @@ p {
   
   .principle-item {
     gap: 18px;
+  }
+}
+
+/* ==========================================================================
+   15. Career Page (/kariera/*)
+   ========================================================================== */
+.job {
+  padding-top: calc(var(--header-desktop-height) + 88px);
+  padding-bottom: 140px;
+}
+
+.job-title {
+  font-size: clamp(1.9rem, 4vw, 3.1rem);
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  max-width: 860px;
+  text-wrap: balance;
+}
+
+.job-terms {
+  margin-top: 24px;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+/* Single text column, roughly 65–75 characters per line */
+.job-body {
+  max-width: 620px;
+  margin-top: 56px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.job-body p + p {
+  margin-top: 20px;
+}
+
+.job-body strong {
+  font-weight: 600;
+}
+
+.job-intro {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2.2vw, 1.4rem);
+  line-height: 1.55;
+}
+
+.job-body .job-cta {
+  margin-top: 36px;
+}
+
+.job-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: var(--accent-color);
+  color: var(--bg-white);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  transition: background-color var(--transition-smooth);
+}
+
+.job-button:hover {
+  background-color: var(--text-primary);
+}
+
+.job-email {
+  margin-top: 16px;
+  color: var(--text-secondary);
+}
+
+.job-section {
+  margin-top: 64px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border-color);
+}
+
+.job-section h2 {
+  font-size: clamp(1.5rem, 2.8vw, 1.8rem);
+  line-height: 1.4;
+  margin-bottom: 20px;
+  text-wrap: balance;
+}
+
+.job-list li,
+.job-steps li {
+  position: relative;
+  padding-left: 28px;
+}
+
+.job-list li + li,
+.job-steps li + li {
+  margin-top: 12px;
+}
+
+.job-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.82em;
+  width: 12px;
+  height: 1px;
+  background-color: var(--accent-color);
+}
+
+.job-steps {
+  list-style: none;
+  counter-reset: job-step;
+}
+
+.job-steps li {
+  counter-increment: job-step;
+}
+
+.job-steps li::before {
+  content: counter(job-step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  line-height: 1.1;
+  color: var(--accent-color);
+}
+
+.job-list + p,
+.job-steps + p {
+  margin-top: 24px;
+}
+
+.job-privacy {
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.job-privacy h2 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.job-privacy p {
+  color: var(--text-secondary);
+}
+
+.job-privacy p + p {
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .job {
+    padding-top: calc(var(--header-mobile-height) + 40px);
+    padding-bottom: 80px;
+  }
+
+  .job-body {
+    margin-top: 36px;
+  }
+
+  .job-section {
+    margin-top: 44px;
+    padding-top: 32px;
   }
 }
